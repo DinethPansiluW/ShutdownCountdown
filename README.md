@@ -7,7 +7,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows" alt="Platform Windows 10 / 11" />
-    <img src="https://img.shields.io/badge/Edition-Installer%20%26%20Portable-22c55e?style=for-the-badge" alt="Installer and Portable" />
+    <img src="https://img.shields.io/badge/Installer-Windows%20Setup-22c55e?style=for-the-badge" alt="Windows Installer" />
   </p>
 </div>
 
@@ -34,7 +34,7 @@
 - **Remembers Your Settings** — Automatically saves your custom countdown time (minimum `00:03`) and sound mute preference across restarts.
 - **Silent by Default** — Launches muted out of the box; click the speaker icon in the title bar anytime to enable countdown tick and completion alerts.
 - **Fail-Safe Cancel Protection** — Clicking **Cancel**, opening **Edit**, pressing **Esc**, or closing the window immediately aborts any pending system shutdown.
-- **Clean Windows Experience** — Includes both a standard per-user Windows Installer (no administrator rights required) and a single-file Portable executable.
+- **Clean Windows Installer** — Per-user Windows Setup (no administrator rights required) with Desktop & Start Menu shortcuts and clean uninstall support.
 
 ---
 
@@ -51,13 +51,11 @@
 
 ## Download & Installation
 
-Get the latest Windows (64-bit) `.exe` files from the **Releases** page:
+Download the latest Windows (64-bit) installer from the **Releases** page:
 
-1. **Windows Installer (`Setup.exe`)** *(Recommended)*
-   - Installs cleanly for your user account with Desktop and Start Menu shortcuts.
-   - Automatically closes any running window during updates or uninstalls and appears cleanly in Windows **Installed Apps**.
-2. **Portable Edition (`Portable.exe`)**
-   - Single standalone executable — no installation required, ready to run from anywhere.
+- **Windows Installer (`Setup.exe`)**
+  - Installs cleanly for your user account with Desktop and Start Menu shortcuts.
+  - Automatically closes any running window during updates or uninstalls and appears cleanly in Windows **Installed Apps**.
 
 > **System Requirements:** Windows 10 or Windows 11 (64-bit).
 
